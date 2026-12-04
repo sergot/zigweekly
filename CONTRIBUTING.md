@@ -13,7 +13,7 @@ Thank you for helping. The newsletter is assembled from pull requests.
 
 3. One link per pull request keeps reviews quick and merges conflict-free.
 
-Sections: Language & compiler, ZLS, Community projects, Articles & videos,
+Sections: Articles & videos, Language & compiler, ZLS, Community projects,
 Call for participation, Upcoming events, Jobs.
 
 ## Rules
