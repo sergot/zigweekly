@@ -34,7 +34,7 @@ Want something removed or credited differently? Open an issue or pull request, o
 
 ## Build locally
 
-You need [Zig](https://ziglang.org/download/) 0.17.0 or newer.
+You need [Zig](https://ziglang.org/download/) 0.17.1 or newer.
 
 ```sh
 zig build test
